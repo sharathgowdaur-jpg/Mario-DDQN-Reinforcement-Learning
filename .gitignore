@@ -1,0 +1,36 @@
+# Virtual environments
+mario_env/
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Environment variables
+.env
+.env.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Periodic checkpoints
+checkpoints/mario_episode_*.pth
+checkpoints/mario_continued_*.pth
+
+# Logs
+*.log
+
+# Game ROMs
+*.nes
+*.rom
