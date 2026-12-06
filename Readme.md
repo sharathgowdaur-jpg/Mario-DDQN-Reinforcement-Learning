@@ -660,6 +660,37 @@ purposes and is not affiliated with Nintendo.
 
 ---
 
+## 🎮 Game Environment Preview
+
+<div align="center">
+
+<img src="assets\Mario-DDQN-Reinforcement-Learning.png" width="500" alt="Super Mario Bros Original Environment State"/>
+
+**Super Mario Bros — Original Environment State**
+
+*Game observation captured using the Gym Super Mario Bros environment and visualized through Matplotlib.*
+
+</div>
+
+The original RGB game observation is processed through
+grayscale conversion, image resizing, frame skipping,
+and frame stacking before being passed to the Double
+DQN neural network.
+
+| Observation Property | Configuration |
+|---|---|
+| Environment | SuperMarioBros-1-1-v0 |
+| Original Resolution | 240 × 256 |
+| Colour Channels | RGB |
+| Processed Resolution | 84 × 84 |
+| Frame Stack | 4 |
+| Algorithm | Double DQN |
+
+---
+"# Mario-DDQN-Reinforcement-Learning"
+
+---
+
 ## 👨‍💻 Developer
 
 <div align="center">
@@ -689,32 +720,3 @@ Reinforcement Learning | Deep Learning | Software Engineering
 
 
 ---
-
-## 🎮 Game Environment Preview
-
-<div align="center">
-
-<img src="assets\Mario-DDQN-Reinforcement-Learning.png" width="500" alt="Super Mario Bros Original Environment State"/>
-
-**Super Mario Bros — Original Environment State**
-
-*Game observation captured using the Gym Super Mario Bros environment and visualized through Matplotlib.*
-
-</div>
-
-The original RGB game observation is processed through
-grayscale conversion, image resizing, frame skipping,
-and frame stacking before being passed to the Double
-DQN neural network.
-
-| Observation Property | Configuration |
-|---|---|
-| Environment | SuperMarioBros-1-1-v0 |
-| Original Resolution | 240 × 256 |
-| Colour Channels | RGB |
-| Processed Resolution | 84 × 84 |
-| Frame Stack | 4 |
-| Algorithm | Double DQN |
-
----
-"# Mario-DDQN-Reinforcement-Learning" 
